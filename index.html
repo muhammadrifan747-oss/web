@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>K3 Web - Beranda</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="K3, Keselamatan Kerja, Kesehatan" name="keywords" />
+  <meta content="Website Edukasi Keselamatan dan Kesehatan Kerja" name="description" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #2e8b57;
+      --primary-light: #4caf50;
+      --primary-dark: #1e5631;
+      --accent: #a8e6a1;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: url("img/07d92c7a6bb8f07228c0528c2c04a5de.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .navbar {
+      background-color: #ffffff !important;
+    }
+
+    .navbar .nav-link {
+      color: #2e8b57 !important;
+      font-weight: 600;
+    }
+
+    .navbar .nav-link.active {
+      color: var(--primary-dark) !important;
+      text-decoration: underline;
+    }
+
+    .navbar-brand h2 {
+      color: var(--primary);
+    }
+
+    /* Logo Pojok Kanan Atas */
+    .logo-kanan {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      width: 55px;
+      height: 55px;
+      object-fit: contain;
+      z-index: 2000;
+    }
+
+    .hero-header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: white;
+    }
+
+    .hero-header h1 {
+      color: #ffffff;
+    }
+
+    .btn-light {
+      color: var(--primary-dark);
+      background-color: #ffffff;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-light:hover {
+      background-color: var(--accent);
+      color: #1e5631;
+    }
+
+    h2.text-primary {
+      color: var(--primary) !important;
+    }
+
+    footer {
+      background-color: var(--primary-dark) !important;
+    }
+
+    footer p {
+      color: #e6ffe6;
+    }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-up {
+      animation: fadeUp 1.5s ease-out forwards;
+    }
+
+    .card {
+      border: 2px solid var(--accent);
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow sticky-top p-0">
+    <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+
+      <!-- LOGO PNG -->
+      <img src="img/logo_k3.png" alt="Logo K3"
+           style="width: 45px; height: 45px; object-fit: contain; margin-right: 10px;">
+
+      <h2 class="m-0">K3 Indonesia</h2>
+    </a>
+
+    <button class="navbar-toggler me-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <div class="navbar-nav ms-auto p-4 p-lg-0">
+        <a href="index.html" class="nav-item nav-link active">Beranda</a>
+        <a href="uu.html" class="nav-item nav-link">UU K3</a>
+        <a href="masalah.html" class="nav-item nav-link">Masalah K3</a>
+        <a href="class.html" class="nav-item nav-link">Cara Penanganan K3</a>
+        <a href="tentangkami.html" class="nav-item nav-link">Tentang Kami</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="container-fluid py-5 hero-header mb-5">
+    <div class="container text-center text-white">
+      <h1 class="display-4 mb-3 fade-up">Selamat Datang di Website Edukasi K3</h1>
+      <p class="fs-5">Bangun budaya kerja yang aman, sehat, dan produktif.</p>
+      <a href="uu.html" class="btn btn-light rounded-pill py-3 px-5">Pelajari UU K3</a>
+    </div>
+  </div>
+
+  <!-- Apa Itu K3 -->
+  <div class="container text-center pb-5">
+    <h2 class="text-primary mb-4">Apa Itu K3?</h2>
+
+    <div class="d-flex justify-content-center mb-4">
+      <div class="card shadow-sm" style="width: 80%; border-radius: 15px; overflow: hidden;">
+        <img src="img/civil-maintenance-works-1000x1000.jpg" alt="Gambar K3" class="img-fluid"
+             style="object-fit: cover; aspect-ratio: 16/9;">
+      </div>
+    </div>
+
+    <p class="lead">
+      Keselamatan dan kesehatan kerja (K3) adalah suatu kondisi yang mencakup upaya perlindungan menyeluruh 
+terhadap pekerja agar terhindar dari risiko kecelakaan maupun penyakit akibat pekerjaan, 
+baik yang bersifat fisik maupun mental, dengan tujuan menciptakan lingkungan kerja yang aman, sehat, dan produktif. 
+Keselamatan kerja berfokus pada pencegahan kecelakaan melalui penerapan standar, prosedur, 
+serta penggunaan alat pelindung diri dan sistem kerja yang aman, sedangkan kesehatan kerja merujuk pada pencegahan serta 
+pengendalian penyakit akibat kerja, menjaga kesejahteraan fisik, mental, dan sosial pekerja melalui pemeriksaan kesehatan, 
+pengendalian paparan bahan berbahaya, serta manajemen stres, sehingga K3 secara keseluruhan bukan hanya 
+melindungi pekerja dari cedera dan penyakit, tetapi juga meningkatkan produktivitas, mengurangi kerugian perusahaan, 
+serta membangun budaya kerja yang aman dan berkelanjutan.
+
+Lebih lanjut, Menurut PP No. 50 Tahun 2012, K3 adalah segala kegiatan untuk menjamin dan melindungi keselamatan serta kesehatan tenaga kerja 
+melalui upaya pencegahan kecelakaan kerja dan penyakit akibat kerja.
+  </div>
+
+  <!-- BERITA K3 -->
+  <div class="container mt-5 mb-5" style="max-width: 800px;">
+    <h2 class="text-primary mb-4">Berita K3 Terbaru</h2>
+
+    <!-- ITEM 1 -->
+    <div class="d-flex align-items-start mb-4 pb-4" style="border-bottom: 1px solid #ccc;">
+      <img src="img/menaker-ajak-pimpinan-perusahaan-di-kaltim-ubah-mindset-untuk-perkuat-k3-1761794421322_43.jpeg"
+           style="width: 110px; height: 70px; object-fit: cover; border-radius: 5px;" />
+      <div class="ms-3">
+        <a href="https://news.detik.com/berita/d-8185297/menaker-ajak-pimpinan-perusahaan-di-kaltim-ubah-mindset-untuk-perkuat-k3"
+           target="_blank" style="text-decoration:none; color:#2e8b57;">
+          <h5 class="mb-1" style="color:#2e8b57;">
+            Menaker Ajak Pimpinan Perusahaan di Kaltim Ubah Mindset untuk Perkuat K3
+          </h5>
+        </a>
+      </div>
+    </div>
+
+    <!-- ITEM 2 -->
+    <div class="d-flex align-items-start mb-4 pb-4" style="border-bottom: 1px solid #ccc;">
+      <img src="img/dprd-batam-menggelar-rdp-terkait-kasus-kecelekaan-di-pt-asl-shypyard-alamudin-hamapudetiksumut-1761711790243_169.jpeg"
+           style="width: 110px; height: 70px; object-fit: cover; border-radius: 5px;" />
+      <div class="ms-3">
+        <a href="https://www.detik.com/sumut/berita/d-8183636/dprd-batam-minta-pt-asl-shipyard-benahi-sistem-k3-beri-kompensasi-korban"
+           target="_blank" style="text-decoration:none; color:#2e8b57;">
+          <h5 class="mb-1" style="color:#2e8b57;">
+            DPRD Batam Minta PT ASL Shipyard Benahi Sistem K3 & Beri Kompensasi Korban
+          </h5>
+        </a>
+      </div>
+    </div>
+
+    <!-- ITEM 3 -->
+    <div class="d-flex align-items-start mb-4 pb-4" style="border-bottom: 1px solid #ccc;">
+      <img src="img/gedung-baru-kpk-2_169.jpeg"
+           style="width: 110px; height: 70px; object-fit: cover; border-radius: 5px;" />
+      <div class="ms-3">
+        <a href="https://news.detik.com/berita/d-8084742/kpk-sebut-kasus-pemerasan-k3-kemnaker-buat-upah-pekerja-terpotong"
+           target="_blank" style="text-decoration:none; color:#2e8b57;">
+          <h5 class="mb-1" style="color:#2e8b57;">
+            KPK: Kasus Pemerasan K3 Kemnaker Membuat Upah Pekerja Terpotong
+          </h5>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="container-fluid text-light text-center py-3">
+    <p class="mb-0">&copy; 2025 K3 Indonesia. Designed by Kelompok 3</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
